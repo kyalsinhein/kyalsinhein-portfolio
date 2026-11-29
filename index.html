@@ -811,7 +811,7 @@ html body .lang-switch::before,html body .lang-switch::after{cursor:url("data:im
     <div class="about-content">
       <div class="about-text reveal-left">
         <h3 data-i18n="profile_h">Profile</h3>
-          <p data-i18n="about_p1">I'm a Junior Software Engineer with a strong foundation in full-stack development and a growing interest in cloud security. I enjoy building RESTful APIs and database-driven applications, and I led a four-developer Agile team to deliver a working academic project.</p>
+          <p data-i18n="about_p1">I'm a Junior Software Engineer with a strong foundation in backend development and a growing interest in cloud security. I enjoy building RESTful APIs and database-driven applications, and I led a four-developer Agile team to deliver a working academic project.</p>
           <p data-i18n="about_p2">I've refactored database logic, built a geospatial web app mapping 1,000+ Bristol bus stops with GeoJSON, and I care about writing clean, maintainable code. I recently completed my MSc in IT at UWE Bristol, specialising in Cloud Computing and Big Data. Outside of work, I love playing the guitar, listening to music, and exploring the tech world.</p>
         <div class="skill-pills" style="margin-top:24px;">
           <span class="skill-pill">Python</span><span class="skill-pill">JavaScript</span><span class="skill-pill">SQL</span><span class="skill-pill">Flask</span><span class="skill-pill">FastAPI</span><span class="skill-pill">Streamlit</span><span class="skill-pill">HTML/CSS</span><span class="skill-pill">Git</span><span class="skill-pill">MySQL</span><span class="skill-pill">SQLite</span><span class="skill-pill">Agile/Scrum</span><span class="skill-pill">REST APIs</span><span class="skill-pill">Docker</span>
@@ -1120,7 +1120,7 @@ html body .lang-switch::before,html body .lang-switch::after{cursor:url("data:im
 <div class="container">
 <div class="footer-content">
 <div class="footer-logo">Kyal Sin Hein<span>.</span></div>
-<p class="footer-text">Junior Software Engineer · Python · Flask · Full-Stack · REST APIs</p>
+<p class="footer-text">Junior Software Engineer · Python · Flask · SQL · REST APIs</p>
 <div class="social-links">
 <a href="https://www.linkedin.com/in/kyalsinhein/" target="_blank" rel="noopener" title="LinkedIn"><i class="fab fa-linkedin-in"></i></a>
 <a href="https://github.com/kyalsinhein" target="_blank" rel="noopener" title="GitHub"><i class="fab fa-github"></i></a>
@@ -1190,7 +1190,7 @@ const I18N_MY={
   nav_awards:"ဆုတံဆိပ်များ",
   nav_contact:"ဆက်သွယ်ရန်",
 
-  about_p1:"ကျွန်တော်က အခုလက်ရှိမှာတော့ full-stack development နှင့် cloud security တို့မှာ အခြေခံကောင်းကောင်း ရှိထားပြီး cloud security ကို အဓိကထား ဆက်လက်လေ့လာနေတဲ့ Junior Software Engineer တစ်ယောက်ပါ။ RESTful API တွေနဲ့ database ကို အခြေခံပြီး application များ ရေးသားဖူးပါတယ်။ ဒါ့အပြင်  academic ပရောဂျက် application တစ်ခုကိုလည်း team leader တစ်ယောက်အနေနဲ့ developer လေးဦးပါတဲ့ Agile team တစ်ခုကို ဦးဆောင်ခဲ့ဖူးပါတယ်။",
+  about_p1:"ကျွန်တော်က အခုလက်ရှိမှာတော့ backend development နှင့် cloud security တို့မှာ အခြေခံကောင်းကောင်း ရှိထားပြီး cloud security ကို အဓိကထား ဆက်လက်လေ့လာနေတဲ့ Junior Software Engineer တစ်ယောက်ပါ။ RESTful API တွေနဲ့ database ကို အခြေခံပြီး application များ ရေးသားဖူးပါတယ်။ ဒါ့အပြင်  academic ပရောဂျက် application တစ်ခုကိုလည်း team leader တစ်ယောက်အနေနဲ့ developer လေးဦးပါတဲ့ Agile team တစ်ခုကို ဦးဆောင်ခဲ့ဖူးပါတယ်။",
   about_p2:"Refactoring ဟုခေါ်သော database logic များကို ပြန်လည်ပြုပြင်ရေးသားခြင်း ၊ Bristol မြို့ရှိ ဘတ်စ်ကားမှတ်တိုင် ၁,၀၀၀ ကျော်အတွက် geospatial web application (GeoJSON) ရေးသားခြင်းနှင့် ပြင်ဆင်ထိန်းသိမ်းရလွယ်ကူသော maintainable codes များ ရေးသားခြင်းတို့တွင်လည်း အတွေ့အကြုံရှိပါတယ်။ UWE Bristol မှ Cloud Computing နှင့် Big Data ဘာသာရပ်များကို အထူးပြု၍ MSc in IT ဘွဲ့ကို မကြာသေးမီက ရရှိထားပါတယ်။ အလုပ်ပြင်ပမှာတော့ ဂစ်တာတီးခြင်း၊ ဂီတနားထောင်ခြင်းနဲ့ နည်းပညာလောကကို စူးစမ်းလေ့လာခြင်းတို့ကို ဝါသနာပါပါတယ်။",
 
   cs_sum:"AWS၊ Azure နှင့် GCP တို့မှ cloud misconfiguration များကို စစ်ဆေးပြီး remediation script များပြန်လည်ထုတ်ပေးသော human-in-the-loop စနစ်ပါတဲ့ pipeline တစ်ခု ဖြစ်ပါတယ်။",
@@ -1331,7 +1331,7 @@ muteBtn.addEventListener('click',()=>{
 });
 
 /* ── Typing animation ── */
-const phrases=['Junior Software Engineer','Python • Flask • JavaScript','REST APIs & Databases','Agile Full-Stack Development'];
+const phrases=['Junior Software Engineer','Python • Flask • JavaScript','REST APIs & Databases','Agile Software Development'];
 let pIdx=0,cIdx=0,deleting=false;
 const typedEl=document.getElementById('typed-el');
 function typeLoop(){
